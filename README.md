@@ -121,7 +121,7 @@ A curated list of awesome FORTRAN 77 libraries, tools, and resources.
 
 * [f2go](https://github.com/Konstantin8105/f4go) ⭐ 51 | 🐛 7 | 🌐 Go | 📅 2023-08-17
   – FORTRAN 77-to-Go translator.
-* [f2cl](https://github.com/rtoy/f2cl) ⭐ 14 | 🐛 0 | 🌐 Common Lisp | 📅 2026-05-18
+* [f2cl](https://github.com/rtoy/f2cl) ⭐ 13 | 🐛 0 | 🌐 Common Lisp | 📅 2026-05-18
   – A FORTRAN 77 to Common Lisp translator.
 * [f2cpp](https://github.com/victorliu/f2cpp) ⭐ 12 | 🐛 0 | 🌐 Perl | 📅 2010-02-10
   – Perl script to convert FORTRAN 77 to C++ (requires GNU Fortran runtime).
@@ -641,4 +641,4 @@ A curated list of awesome FORTRAN 77 libraries, tools, and resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

@@ -50,7 +50,7 @@
                 "open_issues": 0,
                 "owner": "rtoy",
                 "repo": "f2cl",
-                "stars": 14,
+                "stars": 13,
                 "topics": [
                   "fortran",
                   "lisp",
@@ -781,7 +781,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:47:41.247Z",
+    "last_updated": "2026-11-29T08:32:44.727Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome FORTRAN 77 resources",
